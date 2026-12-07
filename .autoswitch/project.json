@@ -9,7 +9,14 @@
     {
       "id": "39r4pmnmutqr",
       "agentId": "claude",
-      "startedAt": 1796580866093
+      "startedAt": 1796580866093,
+      "endedAt": 1796636012770,
+      "endReason": "Switched on another device"
+    },
+    {
+      "id": "hufoc4p3ozqa",
+      "agentId": "chatgpt",
+      "startedAt": 1796636012770
     }
   ],
   "log": [
@@ -23,6 +30,18 @@
       "id": "ih46ys4sv0a5",
       "at": 1796580866093,
       "text": "Created GitHub repo GigaChad-Suryansh/testauto",
+      "kind": "note"
+    },
+    {
+      "id": "n9s7149hozqa",
+      "at": 1796636012770,
+      "text": "Started with ChatGPT",
+      "kind": "start"
+    },
+    {
+      "id": "bxn89bstp2z0",
+      "at": 1796636016972,
+      "text": "Pulled ROADMAP.md from GitHub",
       "kind": "note"
     }
   ]
