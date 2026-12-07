@@ -16,7 +16,14 @@
     {
       "id": "hufoc4p3ozqa",
       "agentId": "chatgpt",
-      "startedAt": 1796636012770
+      "startedAt": 1796636012770,
+      "endedAt": 1796636132430,
+      "endReason": "Limit reached"
+    },
+    {
+      "id": "tjmoixwjrk26",
+      "agentId": "grok",
+      "startedAt": 1796636132430
     }
   ],
   "log": [
@@ -42,6 +49,18 @@
       "id": "bxn89bstp2z0",
       "at": 1796636016972,
       "text": "Pulled ROADMAP.md from GitHub",
+      "kind": "note"
+    },
+    {
+      "id": "4gg9t8pnrk26",
+      "at": 1796636132430,
+      "text": "Switched ChatGPT → Grok",
+      "kind": "switch"
+    },
+    {
+      "id": "e8szm2h4rk26",
+      "at": 1796636132430,
+      "text": "ChatGPT made no commits",
       "kind": "note"
     }
   ]
