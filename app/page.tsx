@@ -1,16 +1,20 @@
+import Hero from "@/components/Hero";
+import ContentRow from "@/components/ContentRow";
+import { categories, heroVideo } from "@/data/mock";
+
 export default function Home() {
   return (
-    <main className="min-h-screen flex items-center justify-center">
-      <div className="text-center space-y-4">
-        <h1 className="text-5xl font-bold tracking-tight">
-          TA
-        </h1>
-        <p className="text-zinc-400 text-lg">
-          YouTube-like platform • Netflix-style interface
-        </p>
-        <p className="text-sm text-zinc-500 mt-8">
-          Foundation ready. Next: Hero + Content Rows
-        </p>
+    <main className="min-h-screen bg-[#141414]">
+      <Hero video={heroVideo} />
+
+      <div className="relative z-10 -mt-16 md:-mt-24 pb-16 space-y-2">
+        {categories.map((category) => (
+          <ContentRow
+            key={category.id}
+            title={category.title}
+            videos={category.videos}
+          />
+        ))}
       </div>
     </main>
   );

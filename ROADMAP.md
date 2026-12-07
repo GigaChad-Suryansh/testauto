@@ -8,12 +8,12 @@
 - [x] Set up basic project structure (components, data, types)
 
 ## Phase 1 — Core Netflix-style UI
-- [ ] Create mock video data (categories + videos)
-- [ ] Build Hero / Billboard section
-- [ ] Build horizontal ContentRow component (Netflix-style)
-- [ ] Build Home page with multiple rows
-- [ ] Hover effects + scale animations on cards
-- [ ] Responsive layout (desktop-first, then mobile)
+- [x] Create mock video data (categories + videos)
+- [x] Build Hero / Billboard section
+- [x] Build horizontal ContentRow component (Netflix-style)
+- [x] Build Home page with multiple rows
+- [x] Hover effects + scale animations on cards
+- [ ] Responsive layout polish (desktop-first, then mobile)
 
 ## Phase 2 — Video Experience
 - [ ] Video detail / watch page
